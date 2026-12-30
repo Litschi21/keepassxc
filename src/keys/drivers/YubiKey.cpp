@@ -108,7 +108,7 @@ int YubiKey::connectedKeys()
     return m_connectedKeys;
 }
 
-QString YubiKey::errorMessage()
+const QString& YubiKey::errorMessage()
 {
     return m_error;
 }

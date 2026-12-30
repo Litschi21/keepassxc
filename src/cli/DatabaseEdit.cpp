@@ -110,7 +110,7 @@ int DatabaseEdit::executeWithDatabase(QSharedPointer<Database> database, QShared
 QSharedPointer<CompositeKey> DatabaseEdit::getNewDatabaseKey(QSharedPointer<Database> database,
                                                              bool updatePassword,
                                                              bool removePassword,
-                                                             QString newFileKeyPath,
+                                                             const QString& newFileKeyPath,
                                                              bool removeKeyFile)
 {
     auto& err = Utils::STDERR;

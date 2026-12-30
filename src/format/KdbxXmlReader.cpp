@@ -204,7 +204,7 @@ void KdbxXmlReader::raiseError(const QString& errorMessage)
     m_errorStr = errorMessage;
 }
 
-QByteArray KdbxXmlReader::headerHash() const
+const QByteArray& KdbxXmlReader::headerHash() const
 {
     return m_headerHash;
 }

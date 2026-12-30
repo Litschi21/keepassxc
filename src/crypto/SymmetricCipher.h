@@ -63,7 +63,7 @@ public:
     void reset();
     Mode mode();
 
-    QString errorString() const;
+    const QString& errorString() const;
 
     static Mode cipherUuidToMode(const QUuid& uuid);
     static Mode stringToMode(const QString& cipher);

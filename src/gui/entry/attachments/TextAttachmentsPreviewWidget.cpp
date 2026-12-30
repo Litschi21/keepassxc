@@ -68,7 +68,7 @@ void TextAttachmentsPreviewWidget::openAttachment(attachments::Attachment attach
     updateUi();
 }
 
-attachments::Attachment TextAttachmentsPreviewWidget::getAttachment() const
+const attachments::Attachment& TextAttachmentsPreviewWidget::getAttachment() const
 {
     return m_attachment;
 }

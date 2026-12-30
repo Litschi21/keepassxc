@@ -106,7 +106,7 @@ namespace FdoSecrets
          * List of sessions
          * @return
          */
-        QList<Session*> sessions() const;
+        const QList<Session*>& sessions() const;
 
         FdoSecretsPlugin* plugin() const
         {

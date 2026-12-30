@@ -308,7 +308,7 @@ QSharedPointer<Database> DatabaseOpenWidget::database()
     return m_db;
 }
 
-QString DatabaseOpenWidget::filename()
+const QString& DatabaseOpenWidget::filename()
 {
     return m_filename;
 }

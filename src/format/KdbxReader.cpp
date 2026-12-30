@@ -109,7 +109,7 @@ bool KdbxReader::hasError() const
     return m_error;
 }
 
-QString KdbxReader::errorString() const
+const QString& KdbxReader::errorString() const
 {
     return m_errorStr;
 }

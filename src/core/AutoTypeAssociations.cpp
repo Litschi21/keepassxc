@@ -92,7 +92,7 @@ AutoTypeAssociations::Association AutoTypeAssociations::get(int index) const
     return m_associations.at(index);
 }
 
-QList<AutoTypeAssociations::Association> AutoTypeAssociations::getAll() const
+const QList<AutoTypeAssociations::Association>& AutoTypeAssociations::getAll() const
 {
     return m_associations;
 }

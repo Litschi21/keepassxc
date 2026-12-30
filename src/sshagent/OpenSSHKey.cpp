@@ -73,12 +73,12 @@ bool OpenSSHKey::operator==(const OpenSSHKey& other) const
     return (fingerprint() == other.fingerprint());
 }
 
-const QString OpenSSHKey::cipherName() const
+const QString& OpenSSHKey::cipherName() const
 {
     return m_cipherName;
 }
 
-const QString OpenSSHKey::type() const
+const QString& OpenSSHKey::type() const
 {
     return m_type;
 }
@@ -111,7 +111,7 @@ const QString OpenSSHKey::fingerprint(QCryptographicHash::Algorithm algo) const
     return "HASH:" + QString::fromLatin1(rawHash.toHex());
 }
 
-const QString OpenSSHKey::comment() const
+const QString& OpenSSHKey::comment() const
 {
     return m_comment;
 }
@@ -189,7 +189,7 @@ const QString OpenSSHKey::privateKey()
     return out;
 }
 
-const QString OpenSSHKey::errorString() const
+const QString& OpenSSHKey::errorString() const
 {
     return m_error;
 }
@@ -509,7 +509,7 @@ bool OpenSSHKey::openKey(const QString& passphrase)
     return false;
 }
 
-bool OpenSSHKey::readKeyParts(BinaryStream& in, const QList<KeyPart> parts, BinaryStream& out)
+bool OpenSSHKey::readKeyParts(BinaryStream& in, const QList<KeyPart>& parts, BinaryStream& out)
 {
     for (auto part : parts) {
         switch (part) {

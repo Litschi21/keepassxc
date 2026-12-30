@@ -139,7 +139,7 @@ bool OpVaultReader::hasError()
     return !m_error.isEmpty();
 }
 
-QString OpVaultReader::errorString()
+const QString& OpVaultReader::errorString()
 {
     return m_error;
 }

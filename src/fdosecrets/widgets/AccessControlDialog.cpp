@@ -199,7 +199,7 @@ void AccessControlDialog::dialogFinished(int result)
     emit finished(m_decisions, futureDecision);
 }
 
-QHash<QUuid, AuthDecision> AccessControlDialog::decisions() const
+const QHash<QUuid, AuthDecision>& AccessControlDialog::decisions() const
 {
     return m_decisions;
 }

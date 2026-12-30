@@ -75,7 +75,7 @@ void BrowserEntryConfig::deny(const QString& host)
     m_allowedHosts.remove(host);
 }
 
-QString BrowserEntryConfig::realm() const
+const QString& BrowserEntryConfig::realm() const
 {
     return m_realm;
 }

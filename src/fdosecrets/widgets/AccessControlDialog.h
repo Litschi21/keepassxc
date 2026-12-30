@@ -72,7 +72,7 @@ public:
         DenyAll,
     };
 
-    QHash<QUuid, AuthDecision> decisions() const;
+    const QHash<QUuid, AuthDecision>& decisions() const;
 
 signals:
     void finished(const QHash<QUuid, AuthDecision>& results, AuthDecision forFutureEntries);

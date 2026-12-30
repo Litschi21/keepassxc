@@ -50,7 +50,7 @@ namespace FdoSecrets
         return {};
     }
 
-    QString Session::peer() const
+    const QString& Session::peer() const
     {
         return m_peer;
     }

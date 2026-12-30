@@ -42,7 +42,7 @@ public:
     QSharedPointer<Database> convert(QDir& opdataDir, const QString& password);
 
     bool hasError();
-    QString errorString();
+    const QString& errorString();
 
 private:
     struct DerivedKeyHMAC

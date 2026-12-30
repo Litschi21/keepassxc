@@ -33,7 +33,7 @@ public:
     YubiKeySlot slotData() const;
 
     virtual bool challenge(const QByteArray& challenge);
-    QString error() const;
+    const QString& error() const;
 
     QByteArray serialize() const override;
     void deserialize(const QByteArray& data) override;

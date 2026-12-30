@@ -112,7 +112,7 @@ namespace FdoSecrets
         /**
          * @return The unique DBus address of the client
          */
-        QString address() const
+        const QString& address() const
         {
             return m_process.address;
         }

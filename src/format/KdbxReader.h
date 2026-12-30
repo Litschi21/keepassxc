@@ -43,7 +43,7 @@ public:
     bool readDatabase(QIODevice* device, QSharedPointer<const CompositeKey> key, Database* db);
 
     bool hasError() const;
-    QString errorString() const;
+    const QString& errorString() const;
 
     KeePass2::ProtectedStreamAlgo protectedStreamAlgo() const;
 

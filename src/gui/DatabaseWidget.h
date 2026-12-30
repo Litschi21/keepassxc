@@ -88,7 +88,7 @@ public:
     bool isEntryEditActive() const;
     bool isGroupEditActive() const;
 
-    QString getCurrentSearch();
+    const QString& getCurrentSearch();
     void refreshSearch();
 
     GroupView* groupView();

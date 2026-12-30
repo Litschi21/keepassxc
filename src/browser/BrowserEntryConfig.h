@@ -41,7 +41,7 @@ public:
     void allow(const QString& host);
     bool isDenied(const QString& host) const;
     void deny(const QString& host);
-    QString realm() const;
+    const QString& realm() const;
     void setRealm(const QString& realm);
 
 private:

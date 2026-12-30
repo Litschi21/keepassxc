@@ -50,7 +50,7 @@ public:
                       OpenSSHKey& key,
                       bool decrypt);
 
-    const QString errorString() const;
+    const QString& errorString() const;
 
     bool allowUseOfSshKey() const;
     bool addAtDatabaseOpen() const;
@@ -59,10 +59,10 @@ public:
     bool useLifetimeConstraintWhenAdding() const;
     int lifetimeConstraintDuration() const;
 
-    const QString selectedType() const;
-    const QString attachmentName() const;
+    const QString& selectedType() const;
+    const QString& attachmentName() const;
     bool saveAttachmentToTempFile() const;
-    const QString fileName() const;
+    const QString& fileName() const;
     const QString fileNameEnvSubst(QProcessEnvironment environment = QProcessEnvironment::systemEnvironment()) const;
 
     void setAllowUseOfSshKey(bool allowUseOfSshKey);

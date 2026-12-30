@@ -115,7 +115,7 @@ bool DatabaseSettingsWidgetGeneral::saveSettings()
             if (result == MessageBox::Delete) {
                 recycleBin->deleteLater();
             } else {
-                recycleBin->setName(recycleBin->name().append(tr(" (old)")));
+                recycleBin->setName(recycleBin->name() + tr(" (old)"));
                 recycleBin->setIcon(Group::DefaultIconNumber);
             }
         }

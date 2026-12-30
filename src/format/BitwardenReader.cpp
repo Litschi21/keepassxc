@@ -344,7 +344,7 @@ bool BitwardenReader::hasError()
     return !m_error.isEmpty();
 }
 
-QString BitwardenReader::errorString()
+const QString& BitwardenReader::errorString()
 {
     return m_error;
 }

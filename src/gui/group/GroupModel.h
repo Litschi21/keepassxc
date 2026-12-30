@@ -49,7 +49,7 @@ public:
 
 private:
     QModelIndex parent(Group* group) const;
-    void collectIndexesRecursively(QList<QModelIndex>& indexes, QList<Group*> groups);
+    void collectIndexesRecursively(QList<QModelIndex>& indexes, const QList<Group*>& groups);
 
 private slots:
     void groupDataChanged(Group* group);

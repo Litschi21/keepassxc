@@ -83,7 +83,7 @@ int Show::executeWithDatabase(QSharedPointer<Database> database, QSharedPointer<
     if (showAllAttributes) {
         attributesWereSpecified = false;
         attributes = EntryAttributes::DefaultAttributes;
-        for (QString fieldName : Utils::EntryFieldNames) {
+        for (const QString& fieldName : Utils::EntryFieldNames) {
             attributes.append(fieldName);
         }
         // Adding the custom attributes after the default attributes so that
@@ -98,7 +98,7 @@ int Show::executeWithDatabase(QSharedPointer<Database> database, QSharedPointer<
         // If no attributes are specified, output the default attribute set.
         attributesWereSpecified = false;
         attributes = EntryAttributes::DefaultAttributes;
-        for (QString fieldName : Utils::EntryFieldNames) {
+        for (const QString& fieldName : Utils::EntryFieldNames) {
             attributes.append(fieldName);
         }
     }

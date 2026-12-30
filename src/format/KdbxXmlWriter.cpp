@@ -88,7 +88,7 @@ bool KdbxXmlWriter::hasError()
     return m_error;
 }
 
-QString KdbxXmlWriter::errorString()
+const QString& KdbxXmlWriter::errorString()
 {
     return m_errorStr;
 }

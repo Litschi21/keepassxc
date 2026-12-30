@@ -85,16 +85,16 @@ public:
     const QString uuidToHex() const;
     int iconNumber() const;
     const QUuid& iconUuid() const;
-    QString foregroundColor() const;
-    QString backgroundColor() const;
-    QString overrideUrl() const;
+    const QString& foregroundColor() const;
+    const QString& backgroundColor() const;
+    const QString& overrideUrl() const;
     QString tags() const;
-    QStringList tagList() const;
+    const QStringList& tagList() const;
     const TimeInfo& timeInfo() const;
     bool autoTypeEnabled() const;
     bool groupAutoTypeEnabled() const;
     int autoTypeObfuscation() const;
-    QString defaultAutoTypeSequence() const;
+    const QString& defaultAutoTypeSequence() const;
     QString effectiveAutoTypeSequence() const;
     QList<QString> autoTypeSequences(const QString& pattern = {}) const;
     AutoTypeAssociations* autoTypeAssociations();
@@ -170,7 +170,7 @@ public:
     void addTag(const QString& tag);
     void removeTag(const QString& tag);
 
-    QList<Entry*> historyItems();
+    const QList<Entry*>& historyItems();
     const QList<Entry*>& historyItems() const;
     void addHistoryItem(Entry* entry);
     void setHistoryOwner(Entry* entry);

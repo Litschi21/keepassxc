@@ -34,7 +34,7 @@ public:
     QSharedPointer<Database> convert(const QString& path);
 
     bool hasError();
-    QString errorString();
+    const QString& errorString();
 
 private:
     QString m_error;

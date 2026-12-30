@@ -26,7 +26,7 @@ ActionCollection* ActionCollection::instance()
     return &ac;
 }
 
-QList<QAction*> ActionCollection::actions() const
+const QList<QAction*>& ActionCollection::actions() const
 {
     return m_actions;
 }

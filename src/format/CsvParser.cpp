@@ -373,12 +373,12 @@ int CsvParser::getFileSize() const
     return m_csv.size();
 }
 
-CsvTable CsvParser::getCsvTable() const
+const CsvTable& CsvParser::getCsvTable() const
 {
     return m_table;
 }
 
-QString CsvParser::getStatus() const
+const QString& CsvParser::getStatus() const
 {
     return m_statusMsg;
 }

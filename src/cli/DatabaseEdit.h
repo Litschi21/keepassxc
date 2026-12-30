@@ -34,7 +34,7 @@ private:
     QSharedPointer<CompositeKey> getNewDatabaseKey(QSharedPointer<Database> database,
                                                    bool updatePassword,
                                                    bool removePassword,
-                                                   QString newFileKeyPath,
+                                                   const QString& newFileKeyPath,
                                                    bool removeKeyFile);
 };
 

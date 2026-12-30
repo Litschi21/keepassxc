@@ -187,7 +187,7 @@ void ImageAttachmentsWidget::loadImage()
     m_scene->addPixmap(std::move(pixmap));
 }
 
-attachments::Attachment ImageAttachmentsWidget::getAttachment() const
+const attachments::Attachment& ImageAttachmentsWidget::getAttachment() const
 {
     return m_attachment;
 }

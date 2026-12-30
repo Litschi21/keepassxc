@@ -42,7 +42,7 @@ public:
 
     void setActiveWindowTitle(const QString& title);
 
-    QString actionChars();
+    const QString& actionChars();
     int actionCount();
     void clearActions();
 

@@ -32,7 +32,7 @@ public:
     bool exportDatabase(const QString& filename, const QSharedPointer<const Database>& db);
     bool exportDatabase(QIODevice* device, const QSharedPointer<const Database>& db);
     QString exportDatabase(const QSharedPointer<const Database>& db);
-    QString errorString() const;
+    const QString& errorString() const;
 
 private:
     QString exportGroup(const Group* group, QString groupPath = QString());

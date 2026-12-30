@@ -107,7 +107,7 @@ public:
 
     QUuid publicUuid();
     QUuid uuid() const;
-    QString filePath() const;
+    const QString& filePath() const;
     QString canonicalFilePath() const;
     void setFilePath(const QString& filePath);
 
@@ -134,7 +134,7 @@ public:
     void recycleGroup(Group* group);
     void recycleEntry(Entry* entry);
     void emptyRecycleBin();
-    QList<DeletedObject> deletedObjects();
+    const QList<DeletedObject>& deletedObjects();
     const QList<DeletedObject>& deletedObjects() const;
     void addDeletedObject(const DeletedObject& delObj);
     void addDeletedObject(const QUuid& uuid);
@@ -152,7 +152,7 @@ public:
                 bool updateChangedTime = true,
                 bool updateTransformSalt = false,
                 bool transformKey = true);
-    QString keyError();
+    const QString& keyError();
     QByteArray challengeResponseKey() const;
     bool challengeMasterSeed(const QByteArray& masterSeed);
     const QUuid& cipher() const;

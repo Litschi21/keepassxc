@@ -439,7 +439,7 @@ void GroupModel::sortChildren(Group* rootGroup, bool reverse)
     emit layoutChanged();
 }
 
-void GroupModel::collectIndexesRecursively(QList<QModelIndex>& indexes, QList<Group*> groups)
+void GroupModel::collectIndexesRecursively(QList<QModelIndex>& indexes, const QList<Group*>& groups)
 {
     for (auto group : groups) {
         indexes.append(index(group));

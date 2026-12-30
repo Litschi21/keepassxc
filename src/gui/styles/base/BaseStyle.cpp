@@ -133,8 +133,8 @@ namespace Phantom
         struct Grad
         {
             Grad(const QColor& from, const QColor& to)
+              : rgbA{Rgb::ofQColor(from)}
             {
-                rgbA = Rgb::ofQColor(from);
                 rgbB = Rgb::ofQColor(to);
                 lA = rgbA.toHsl().l;
                 lB = rgbB.toHsl().l;

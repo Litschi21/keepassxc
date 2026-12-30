@@ -79,15 +79,15 @@ public:
 
     const QUuid& uuid() const;
     const QString uuidToHex() const;
-    QString name() const;
-    QString notes() const;
-    QString tags() const;
+    const QString& name() const;
+    const QString& notes() const;
+    const QString& tags() const;
     QString fullPath() const;
     int iconNumber() const;
     const QUuid& iconUuid() const;
     const TimeInfo& timeInfo() const;
     bool isExpanded() const;
-    QString defaultAutoTypeSequence() const;
+    const QString& defaultAutoTypeSequence() const;
     QString effectiveAutoTypeSequence() const;
     Group::TriState autoTypeEnabled() const;
     Group::TriState searchingEnabled() const;
@@ -152,9 +152,9 @@ public:
 
     Database* database();
     const Database* database() const;
-    QList<Group*> children();
+    const QList<Group*>& children();
     const QList<Group*>& children() const;
-    QList<Entry*> entries();
+    const QList<Entry*>& entries();
     const QList<Entry*>& entries() const;
     QList<Entry*> referencesRecursive(const Entry* entry) const;
     QList<Entry*> entriesRecursive(bool includeHistoryItems = false) const;

@@ -38,7 +38,7 @@ public:
     QSharedPointer<Database> readDatabase(QIODevice* device, const QString& password, const QString& keyfileName);
     QSharedPointer<Database> readDatabase(const QString& filename, const QString& password, const QString& keyfileName);
     bool hasError();
-    QString errorString();
+    const QString& errorString();
 
 private:
     enum PasswordEncoding

@@ -78,16 +78,16 @@ public:
     void init();
     void clear();
 
-    QString generator() const;
-    QString name() const;
+    const QString& generator() const;
+    const QString& name() const;
     QDateTime nameChanged() const;
-    QString description() const;
+    const QString& description() const;
     QDateTime descriptionChanged() const;
-    QString defaultUserName() const;
+    const QString& defaultUserName() const;
     QDateTime defaultUserNameChanged() const;
     QDateTime settingsChanged() const;
     int maintenanceHistoryDays() const;
-    QString color() const;
+    const QString& color() const;
     bool protectTitle() const;
     bool protectUsername() const;
     bool protectPassword() const;
@@ -95,7 +95,7 @@ public:
     bool protectNotes() const;
     const CustomIconData& customIcon(const QUuid& uuid) const;
     bool hasCustomIcon(const QUuid& uuid) const;
-    QList<QUuid> customIconsOrder() const;
+    const QList<QUuid>& customIconsOrder() const;
     bool recycleBinEnabled() const;
     Group* recycleBin();
     const Group* recycleBin() const;

@@ -36,7 +36,7 @@ int Kdf::rounds() const
     return m_rounds;
 }
 
-QByteArray Kdf::seed() const
+const QByteArray& Kdf::seed() const
 {
     return m_seed;
 }

@@ -30,7 +30,7 @@ public:
     explicit BinaryStream(QByteArray* ba, QObject* parent = nullptr);
     ~BinaryStream() override;
 
-    const QString errorString() const;
+    const QString& errorString() const;
     QIODevice* device() const;
     void setTimeout(int timeout);
 

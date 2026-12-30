@@ -62,7 +62,7 @@ namespace FdoSecrets
          * The peer application that opened this session
          * @return
          */
-        QString peer() const;
+        const QString& peer() const;
 
         QString id() const;
 

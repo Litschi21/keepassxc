@@ -49,7 +49,7 @@ public:
     void setUsePageant(bool usePageant);
 #endif
 
-    const QString errorString() const;
+    const QString& errorString() const;
     bool isAgentRunning() const;
     bool addIdentity(OpenSSHKey& key, const KeeAgentSettings& settings, const QUuid& databaseUuid);
     bool listIdentities(QList<QSharedPointer<OpenSSHKey>>& list);

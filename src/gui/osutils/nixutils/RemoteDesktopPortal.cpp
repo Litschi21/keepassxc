@@ -104,7 +104,7 @@ void RemoteDesktopPortal::waitForSession()
     }
 }
 
-QString RemoteDesktopPortal::errorString() const
+const QString& RemoteDesktopPortal::errorString() const
 {
     return m_error;
 }

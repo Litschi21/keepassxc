@@ -240,7 +240,7 @@ const QString KeeShare::unsignedContainerFileType()
     return filetype;
 }
 
-bool KeeShare::isContainerType(const QFileInfo& fileInfo, const QString type)
+bool KeeShare::isContainerType(const QFileInfo& fileInfo, const QString& type)
 {
     return fileInfo.fileName().endsWith(type, Qt::CaseInsensitive);
 }

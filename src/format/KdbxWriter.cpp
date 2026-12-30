@@ -26,7 +26,7 @@ bool KdbxWriter::hasError() const
     return m_error;
 }
 
-QString KdbxWriter::errorString() const
+const QString& KdbxWriter::errorString() const
 {
     return m_errorStr;
 }

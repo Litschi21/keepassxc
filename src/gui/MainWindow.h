@@ -151,7 +151,7 @@ private slots:
     void releaseContextFocusLock();
     void agentEnabled(bool enabled);
     void updateTrayIcon();
-    void updateProgressBar(int percentage, QString message);
+    void updateProgressBar(int percentage, const QString& message);
     void updateEntryCountLabel();
     void focusSearchWidget();
     void enableMenuAndToolbar();

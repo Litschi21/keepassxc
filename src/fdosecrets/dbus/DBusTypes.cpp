@@ -41,7 +41,7 @@ namespace FdoSecrets
         // from parameter type to on-the-wire type
         QMetaType::registerConverter<T*, QDBusObjectPath>([](const T* obj) { return DBusMgr::objectPathSafe(obj); });
         QMetaType::registerConverter<QList<T*>, QList<QDBusObjectPath>>(
-            [](const QList<T*> objs) { return DBusMgr::objectsToPath(objs); });
+            [](const QList<T*>& objs) { return DBusMgr::objectsToPath(objs); });
 
         // the opposite
         QMetaType::registerConverter<QDBusObjectPath, T*>([weak](const QDBusObjectPath& path) -> T* {

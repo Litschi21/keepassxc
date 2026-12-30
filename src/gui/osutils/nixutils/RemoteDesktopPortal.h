@@ -38,7 +38,7 @@ public:
     void finishSession();
     void closeSession();
     void waitForSession();
-    QString errorString() const;
+    const QString& errorString() const;
 
     bool sendKeysym(int keysym, const QVector<int>& modifierKeysyms, QString& error);
 

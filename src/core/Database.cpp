@@ -694,7 +694,7 @@ const Metadata* Database::metadata() const
  *
  * @return original file path
  */
-QString Database::filePath() const
+const QString& Database::filePath() const
 {
     return m_data.filePath;
 }
@@ -746,7 +746,7 @@ bool Database::ignoreFileChangesUntilSaved() const
     return m_ignoreFileChangesUntilSaved;
 }
 
-QList<DeletedObject> Database::deletedObjects()
+const QList<DeletedObject>& Database::deletedObjects()
 {
     return m_deletedObjects;
 }
@@ -995,7 +995,7 @@ bool Database::setKey(const QSharedPointer<const CompositeKey>& key,
     return true;
 }
 
-QString Database::keyError()
+const QString& Database::keyError()
 {
     return m_keyError;
 }

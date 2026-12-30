@@ -295,7 +295,7 @@ bool KeePass1Reader::hasError()
     return m_error;
 }
 
-QString KeePass1Reader::errorString()
+const QString& KeePass1Reader::errorString()
 {
     return m_errorStr;
 }

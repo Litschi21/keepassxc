@@ -508,7 +508,7 @@ namespace FdoSecrets
         return m_dbToCollection.value(db, nullptr);
     }
 
-    QList<Session*> Service::sessions() const
+    const QList<Session*>& Service::sessions() const
     {
         return m_sessions;
     }

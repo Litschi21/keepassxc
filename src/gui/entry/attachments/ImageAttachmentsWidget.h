@@ -65,7 +65,7 @@ public:
     ~ImageAttachmentsWidget() override;
 
     void openAttachment(attachments::Attachment attachment, attachments::OpenMode mode);
-    attachments::Attachment getAttachment() const;
+    const attachments::Attachment& getAttachment() const;
 
 private slots:
     void onZoomChanged(const QString& zoomText);

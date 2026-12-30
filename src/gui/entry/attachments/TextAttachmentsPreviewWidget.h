@@ -35,7 +35,7 @@ public:
     ~TextAttachmentsPreviewWidget() override;
 
     void openAttachment(attachments::Attachment attachment, attachments::OpenMode mode);
-    attachments::Attachment getAttachment() const;
+    const attachments::Attachment& getAttachment() const;
 
     enum PreviewTextType : int
     {

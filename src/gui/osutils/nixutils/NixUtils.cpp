@@ -441,7 +441,7 @@ bool NixUtils::isClipboardAvailable()
            && remoteDesktopPortal()->isClipboardAvailable();
 }
 
-void NixUtils::handleColorSchemeChanged(QString ns, QString key, QDBusVariant value)
+void NixUtils::handleColorSchemeChanged(const QString& ns, const QString& key, QDBusVariant value)
 {
     if (ns == "org.freedesktop.appearance" && key == "color-scheme") {
         setColorScheme(value);

@@ -42,12 +42,12 @@ Qt::TextElideMode ElidedLabel::elideMode() const
     return m_elideMode;
 }
 
-QString ElidedLabel::rawText() const
+const QString& ElidedLabel::rawText() const
 {
     return m_rawText;
 }
 
-QString ElidedLabel::url() const
+const QString& ElidedLabel::url() const
 {
     return m_url;
 }

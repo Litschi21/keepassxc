@@ -35,7 +35,7 @@ public:
 
     int rounds() const;
     virtual bool setRounds(int rounds);
-    QByteArray seed() const;
+    const QByteArray& seed() const;
     virtual bool setSeed(const QByteArray& seed);
     virtual void randomizeSeed();
 

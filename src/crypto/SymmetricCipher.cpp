@@ -150,7 +150,7 @@ bool SymmetricCipher::aesKdf(const QByteArray& key, int rounds, QByteArray& data
     }
 }
 
-QString SymmetricCipher::errorString() const
+const QString& SymmetricCipher::errorString() const
 {
     return m_error;
 }

@@ -40,5 +40,7 @@ ScreenLockListenerPrivate* ScreenLockListenerPrivate::instance(QWidget* parent)
     return new ScreenLockListenerDBus(parent);
 #elif defined(Q_OS_WIN)
     return new ScreenLockListenerWin(parent);
+#else
+#error "Unsupported Operating System"
 #endif
 }

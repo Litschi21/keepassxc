@@ -33,8 +33,8 @@ public:
     explicit ElidedLabel(const QString& text, QWidget* parent = nullptr, Qt::WindowFlags f = Qt::WindowFlags());
 
     Qt::TextElideMode elideMode() const;
-    QString rawText() const;
-    QString url() const;
+    const QString& rawText() const;
+    const QString& url() const;
 
 public slots:
     void setElideMode(Qt::TextElideMode elideMode);

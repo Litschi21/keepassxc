@@ -157,7 +157,7 @@ namespace FdoSecrets
          * @param objects
          * @return
          */
-        template <typename T> static QList<QDBusObjectPath> objectsToPath(QList<T*> objects)
+        template <typename T> static QList<QDBusObjectPath> objectsToPath(const QList<T*>& objects)
         {
             QList<QDBusObjectPath> res;
             res.reserve(objects.size());

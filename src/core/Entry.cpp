@@ -177,17 +177,17 @@ const QUuid& Entry::iconUuid() const
     return m_data.customIcon;
 }
 
-QString Entry::foregroundColor() const
+const QString& Entry::foregroundColor() const
 {
     return m_data.foregroundColor;
 }
 
-QString Entry::backgroundColor() const
+const QString& Entry::backgroundColor() const
 {
     return m_data.backgroundColor;
 }
 
-QString Entry::overrideUrl() const
+const QString& Entry::overrideUrl() const
 {
     return m_data.overrideUrl;
 }
@@ -197,7 +197,7 @@ QString Entry::tags() const
     return m_data.tags.join(",");
 }
 
-QStringList Entry::tagList() const
+const QStringList& Entry::tagList() const
 {
     return m_data.tags;
 }
@@ -222,7 +222,7 @@ int Entry::autoTypeObfuscation() const
     return m_data.autoTypeObfuscation;
 }
 
-QString Entry::defaultAutoTypeSequence() const
+const QString& Entry::defaultAutoTypeSequence() const
 {
     return m_data.defaultAutoTypeSequence;
 }
@@ -836,7 +836,7 @@ void Entry::setExpiryTime(const QDateTime& dateTime)
     }
 }
 
-QList<Entry*> Entry::historyItems()
+const QList<Entry*>& Entry::historyItems()
 {
     return m_history;
 }

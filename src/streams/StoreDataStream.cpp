@@ -33,7 +33,7 @@ bool StoreDataStream::open(QIODevice::OpenMode mode)
     return result;
 }
 
-QByteArray StoreDataStream::storedData() const
+const QByteArray& StoreDataStream::storedData() const
 {
     return m_storedData;
 }

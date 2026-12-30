@@ -47,9 +47,9 @@ public:
      */
     bool decode(const QByteArray& data, const QByteArray& key, const QByteArray& hmacKey);
 
-    QByteArray getClearText();
+    const QByteArray& getClearText();
 
-    QString errorString();
+    const QString& errorString();
 
 private:
     QByteArray m_clearText;

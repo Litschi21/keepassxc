@@ -46,8 +46,8 @@ public:
     int getFileSize() const;
     int getCsvRows() const;
     int getCsvCols() const;
-    QString getStatus() const;
-    CsvTable getCsvTable() const;
+    const QString& getStatus() const;
+    const CsvTable& getCsvTable() const;
     QStringConverter::Encoding getCodec() const;
 
 protected:

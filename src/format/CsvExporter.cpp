@@ -52,7 +52,7 @@ QString CsvExporter::exportDatabase(const QSharedPointer<const Database>& db)
     return exportHeader() + exportGroup(db->rootGroup());
 }
 
-QString CsvExporter::errorString() const
+const QString& CsvExporter::errorString() const
 {
     return m_error;
 }

@@ -36,13 +36,13 @@ public:
     bool encrypted() const;
     bool openKey(const QString& passphrase = QString());
 
-    const QString cipherName() const;
-    const QString type() const;
+    const QString& cipherName() const;
+    const QString& type() const;
     const QString fingerprint(QCryptographicHash::Algorithm algo = QCryptographicHash::Sha256) const;
-    const QString comment() const;
+    const QString& comment() const;
     const QString publicKey() const;
     const QString privateKey();
-    const QString errorString() const;
+    const QString& errorString() const;
 
     void setType(const QString& type);
     void setCheck(quint32 check);
@@ -68,7 +68,7 @@ private:
         STR_PART,
         UINT8_PART
     };
-    bool readKeyParts(BinaryStream& in, const QList<KeyPart> parts, BinaryStream& out);
+    bool readKeyParts(BinaryStream& in, const QList<KeyPart>& parts, BinaryStream& out);
 
     bool extractPEM(const QByteArray& in, QByteArray& out);
 

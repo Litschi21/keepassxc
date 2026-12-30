@@ -107,7 +107,7 @@ bool HtmlExporter::exportDatabase(const QString& filename,
     return exportDatabase(&file, db, sorted, ascending);
 }
 
-QString HtmlExporter::errorString() const
+const QString& HtmlExporter::errorString() const
 {
     return m_error;
 }

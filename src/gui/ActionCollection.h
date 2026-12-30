@@ -35,7 +35,7 @@ class ActionCollection : public QObject
 public:
     static ActionCollection* instance();
 
-    QList<QAction*> actions() const;
+    const QList<QAction*>& actions() const;
 
     void addAction(QAction* action);
     void addActions(const QList<QAction*>& actions);

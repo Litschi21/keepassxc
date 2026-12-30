@@ -320,7 +320,7 @@ namespace FdoSecrets
         return {};
     }
 
-    const QSet<QString> Collection::aliases() const
+    const QSet<QString>& Collection::aliases() const
     {
         return m_aliases;
     }
@@ -609,7 +609,7 @@ namespace FdoSecrets
         m_items.clear();
     }
 
-    QString Collection::backendFilePath() const
+    const QString& Collection::backendFilePath() const
     {
         return m_backendPath;
     }

@@ -110,17 +110,17 @@ const QString Group::uuidToHex() const
     return Tools::uuidToHex(m_uuid);
 }
 
-QString Group::name() const
+const QString& Group::name() const
 {
     return m_data.name;
 }
 
-QString Group::notes() const
+const QString& Group::notes() const
 {
     return m_data.notes;
 }
 
-QString Group::tags() const
+const QString& Group::tags() const
 {
     return m_data.tags;
 }
@@ -158,7 +158,7 @@ bool Group::isExpanded() const
     return m_data.isExpanded;
 }
 
-QString Group::defaultAutoTypeSequence() const
+const QString& Group::defaultAutoTypeSequence() const
 {
     return m_data.defaultAutoTypeSequence;
 }
@@ -569,7 +569,7 @@ const Database* Group::database() const
     return m_db;
 }
 
-QList<Group*> Group::children()
+const QList<Group*>& Group::children()
 {
     return m_children;
 }
@@ -579,7 +579,7 @@ const QList<Group*>& Group::children() const
     return m_children;
 }
 
-QList<Entry*> Group::entries()
+const QList<Entry*>& Group::entries()
 {
     return m_entries;
 }

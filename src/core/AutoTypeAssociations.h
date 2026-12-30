@@ -41,7 +41,7 @@ public:
     void removeEmpty();
     void update(int index, const AutoTypeAssociations::Association& association);
     AutoTypeAssociations::Association get(int index) const;
-    QList<AutoTypeAssociations::Association> getAll() const;
+    const QList<AutoTypeAssociations::Association>& getAll() const;
     int size() const;
     int associationsSize() const;
     void clear();

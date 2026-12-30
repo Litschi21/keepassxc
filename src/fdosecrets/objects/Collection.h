@@ -95,7 +95,7 @@ namespace FdoSecrets
 
         DBusResult removeAlias(QString alias);
         DBusResult addAlias(QString alias);
-        const QSet<QString> aliases() const;
+        const QSet<QString>& aliases() const;
 
         /**
          * A human readable name of the collection, available even if the db is locked
@@ -105,7 +105,7 @@ namespace FdoSecrets
 
         Group* exposedRootGroup() const;
         DatabaseWidget* backend() const;
-        QString backendFilePath() const;
+        const QString& backendFilePath() const;
         Service* service() const;
 
         static EntrySearcher::SearchTerm attributeToTerm(const QString& key, const QString& value);

@@ -115,12 +115,12 @@ void Metadata::copyAttributesFrom(const Metadata* other)
     m_data = other->m_data;
 }
 
-QString Metadata::generator() const
+const QString& Metadata::generator() const
 {
     return m_data.generator;
 }
 
-QString Metadata::name() const
+const QString& Metadata::name() const
 {
     return m_data.name;
 }
@@ -130,7 +130,7 @@ QDateTime Metadata::nameChanged() const
     return m_data.nameChanged;
 }
 
-QString Metadata::description() const
+const QString& Metadata::description() const
 {
     return m_data.description;
 }
@@ -140,7 +140,7 @@ QDateTime Metadata::descriptionChanged() const
     return m_data.descriptionChanged;
 }
 
-QString Metadata::defaultUserName() const
+const QString& Metadata::defaultUserName() const
 {
     return m_data.defaultUserName;
 }
@@ -155,7 +155,7 @@ int Metadata::maintenanceHistoryDays() const
     return m_data.maintenanceHistoryDays;
 }
 
-QString Metadata::color() const
+const QString& Metadata::color() const
 {
     return m_data.color;
 }
@@ -200,7 +200,7 @@ bool Metadata::hasCustomIcon(const QUuid& uuid) const
     return m_customIcons.contains(uuid);
 }
 
-QList<QUuid> Metadata::customIconsOrder() const
+const QList<QUuid>& Metadata::customIconsOrder() const
 {
     return m_customIconsOrder;
 }

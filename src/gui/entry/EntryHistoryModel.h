@@ -39,7 +39,7 @@ public:
     void setEntries(const QList<Entry*>& entries, Entry* parentEntry);
     void clear();
     void clearDeletedEntries();
-    QList<Entry*> deletedEntries();
+    const QList<Entry*>& deletedEntries();
     void deleteIndex(QModelIndex index);
     void deleteAll();
 

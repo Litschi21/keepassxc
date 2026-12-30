@@ -90,7 +90,7 @@ void KeeAgentSettings::reset()
  *
  * @return translated error message
  */
-const QString KeeAgentSettings::errorString() const
+const QString& KeeAgentSettings::errorString() const
 {
     return m_error;
 }
@@ -125,12 +125,12 @@ int KeeAgentSettings::lifetimeConstraintDuration() const
     return m_lifetimeConstraintDuration;
 }
 
-const QString KeeAgentSettings::selectedType() const
+const QString& KeeAgentSettings::selectedType() const
 {
     return m_selectedType;
 }
 
-const QString KeeAgentSettings::attachmentName() const
+const QString& KeeAgentSettings::attachmentName() const
 {
     return m_attachmentName;
 }
@@ -140,7 +140,7 @@ bool KeeAgentSettings::saveAttachmentToTempFile() const
     return m_saveAttachmentToTempFile;
 }
 
-const QString KeeAgentSettings::fileName() const
+const QString& KeeAgentSettings::fileName() const
 {
     return m_fileName;
 }

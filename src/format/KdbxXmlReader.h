@@ -51,7 +51,7 @@ public:
     bool hasError() const;
     QString errorString() const;
 
-    QByteArray headerHash() const;
+    const QByteArray& headerHash() const;
 
     bool strictMode() const;
     void setStrictMode(bool strictMode);

@@ -57,7 +57,7 @@ void AutoTypePlatformTest::setActiveWindowTitle(const QString& title)
     m_activeWindowTitle = title;
 }
 
-QString AutoTypePlatformTest::actionChars()
+const QString& AutoTypePlatformTest::actionChars()
 {
     return m_actionChars;
 }

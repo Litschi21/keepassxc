@@ -39,7 +39,7 @@ public:
                         bool sorted = true,
                         bool ascending = true);
     QString exportDatabase(const QSharedPointer<const Database>& db, bool sorted = true, bool ascending = true);
-    QString errorString() const;
+    const QString& errorString() const;
 
     virtual ~HtmlExporter() = default;
 

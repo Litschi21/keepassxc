@@ -55,7 +55,7 @@ public:
     void extractDatabase(QByteArray& xmlOutput, Database* db);
 
     bool hasError() const;
-    QString errorString() const;
+    const QString& errorString() const;
 
 protected:
     /**

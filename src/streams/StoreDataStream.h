@@ -27,7 +27,7 @@ class StoreDataStream : public LayeredStream
 public:
     explicit StoreDataStream(QIODevice* baseDevice);
     bool open(QIODevice::OpenMode mode) override;
-    QByteArray storedData() const;
+    const QByteArray& storedData() const;
 
 protected:
     qint64 readData(char* data, qint64 maxSize) override;

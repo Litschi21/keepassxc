@@ -68,7 +68,7 @@ public slots:
     void configureGlobalShortcut(const QString& name) override;
 
 private slots:
-    void handleColorSchemeChanged(QString ns, QString key, QDBusVariant value);
+    void handleColorSchemeChanged(const QString& ns, const QString& key, QDBusVariant value);
     void launchAtStartupRequested(uint response, const QVariantMap& results);
 
 private:

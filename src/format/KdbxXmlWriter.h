@@ -46,7 +46,7 @@ public:
     void disableInnerStreamProtection(bool disable);
     bool innerStreamProtectionDisabled() const;
     bool hasError();
-    QString errorString();
+    const QString& errorString();
 
 private:
     void fillBinaryIdxMap();

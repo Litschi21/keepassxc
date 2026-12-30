@@ -207,7 +207,7 @@ bool ProtonPassReader::hasError()
     return !m_error.isEmpty();
 }
 
-QString ProtonPassReader::errorString()
+const QString& ProtonPassReader::errorString()
 {
     return m_error;
 }

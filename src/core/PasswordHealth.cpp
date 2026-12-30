@@ -81,7 +81,7 @@ QString PasswordHealth::scoreReason() const
     return m_scoreReasons.join("\n");
 }
 
-void PasswordHealth::addScoreReason(QString reason)
+void PasswordHealth::addScoreReason(const QString& reason)
 {
     m_scoreReasons << reason;
 }
@@ -91,7 +91,7 @@ QString PasswordHealth::scoreDetails() const
     return m_scoreDetails.join("\n");
 }
 
-void PasswordHealth::addScoreDetails(QString details)
+void PasswordHealth::addScoreDetails(const QString& details)
 {
     m_scoreDetails.append(details);
 }

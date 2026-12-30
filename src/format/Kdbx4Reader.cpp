@@ -438,7 +438,7 @@ QVariantMap Kdbx4Reader::readVariantMap(QIODevice* device)
 /**
  * @return mapping from attachment keys to binary data
  */
-QHash<QString, QByteArray> Kdbx4Reader::binaryPool() const
+const QHash<QString, QByteArray>& Kdbx4Reader::binaryPool() const
 {
     return m_binaryPool;
 }

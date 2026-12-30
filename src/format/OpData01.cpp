@@ -115,12 +115,12 @@ bool OpData01::decode(const QByteArray& data, const QByteArray& key, const QByte
     return true;
 }
 
-QByteArray OpData01::getClearText()
+const QByteArray& OpData01::getClearText()
 {
     return m_clearText;
 }
 
-QString OpData01::errorString()
+const QString& OpData01::errorString()
 {
     return m_errorStr;
 }

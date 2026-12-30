@@ -27,7 +27,7 @@ bool YubiKeyInterface::isInitialized() const
     return m_initialized;
 }
 
-QString YubiKeyInterface::errorMessage()
+const QString& YubiKeyInterface::errorMessage()
 {
     return m_error;
 }

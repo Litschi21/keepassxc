@@ -43,7 +43,7 @@ YubiKeySlot ChallengeResponseKey::slotData() const
     return m_keySlot;
 }
 
-QString ChallengeResponseKey::error() const
+const QString& ChallengeResponseKey::error() const
 {
     return m_error;
 }

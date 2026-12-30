@@ -134,7 +134,7 @@ QString SSHAgent::securityKeyProvider(bool allowOverride) const
     return skProvider;
 }
 
-const QString SSHAgent::errorString() const
+const QString& SSHAgent::errorString() const
 {
     return m_error;
 }

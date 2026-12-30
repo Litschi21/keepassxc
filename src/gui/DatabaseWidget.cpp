@@ -1899,7 +1899,7 @@ void DatabaseWidget::onDatabaseNonDataChanged()
     }
 }
 
-QString DatabaseWidget::getCurrentSearch()
+const QString& DatabaseWidget::getCurrentSearch()
 {
     return m_lastSearchText;
 }

@@ -34,7 +34,7 @@
 
 namespace
 {
-    QByteArray extractFile(unzFile uf, QString filename)
+    QByteArray extractFile(unzFile uf, const QString& filename)
     {
         if (unzLocateFile(uf, filename.toLatin1(), 2) != UNZ_OK) {
             qWarning("Failed to extract 1PUX document: %s", qPrintable(filename));
@@ -251,7 +251,7 @@ bool OPUXReader::hasError()
     return !m_error.isEmpty();
 }
 
-QString OPUXReader::errorString()
+const QString& OPUXReader::errorString()
 {
     return m_error;
 }

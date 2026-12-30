@@ -39,7 +39,7 @@ BinaryStream::~BinaryStream()
 {
 }
 
-const QString BinaryStream::errorString() const
+const QString& BinaryStream::errorString() const
 {
     return m_error;
 }
